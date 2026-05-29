@@ -1,0 +1,14 @@
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/bin/Debug/net9.0/Exam1
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/bin/Debug/net9.0/Exam1.deps.json
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/bin/Debug/net9.0/Exam1.runtimeconfig.json
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/bin/Debug/net9.0/Exam1.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/bin/Debug/net9.0/Exam1.pdb
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.AssemblyInfoInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.AssemblyInfo.cs
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.csproj.CoreCompileInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/refint/Exam1.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.pdb
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/Exam1.genruntimeconfig.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/Exam1/obj/Debug/net9.0/ref/Exam1.dll
